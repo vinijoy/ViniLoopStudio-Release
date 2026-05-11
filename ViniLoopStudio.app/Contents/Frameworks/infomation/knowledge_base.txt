@@ -1,0 +1,449 @@
+AI 음악 프롬프트 가이드 (정리본)
+개정판: 2025.05.07
+
+--------------------------------
+1. 장르별 음악 프롬프트 키워드
+--------------------------------
+
+[CCM & Classical Style]
+- orchestral
+- piano
+- choir
+- emotional
+- cinematic
+- spiritual
+- symphonic
+
+[Pop & R&B Style]
+- pop
+- rnb
+- catchy hooks
+- emotional vocals
+- smooth groove
+- modern production
+
+[Hip-Hop & Rap Style]
+- hip-hop
+- boom bap
+- trap
+- aggressive rap
+- deep bass
+- rhythmic flow
+
+[Indie & Rock Style]
+- indie rock
+- alternative
+- distorted guitar
+- emotional vocals
+- energetic drums
+
+--------------------------------
+2. K-POP 스타일 프롬프트
+--------------------------------
+
+[K-POP 기본 스타일]
+- k-pop
+- electropop
+- synthpop
+- catchy instrumental
+- mixed voices
+- vocoder effects
+- jersey club
+- afrobeat
+- breakbeat
+
+[걸그룹 스타일]
+- female vocal
+- city pop
+- playful
+- lighthearted
+- rnb
+- hip hop
+- kawaii cute edm
+
+[청량 아이돌 스타일]
+- dancehall
+- dreamy
+- cute funk
+- chill
+- female voice
+
+[센 아이돌 스타일]
+- strong beats
+- dynamic layering
+- wobble bass
+- drum fills
+- dark psytrance
+
+[보이그룹 스타일]
+- symphonic
+- orchestral
+- epic
+- massive male choir
+- grandiose
+- rhythmic
+
+--------------------------------
+3. 특수 장르 & 테마 음악
+--------------------------------
+
+[Horror / Gothic Style]
+- scary
+- halloween
+- theremin
+- gothic
+- dark
+- haunting
+- gloomy
+
+[Dracula Style]
+- orchestral
+- hypnotic
+- horror
+- powerful
+- male chorus
+- ancient chants
+
+[Halloween Music]
+- aggressive violin
+- dystopian
+- shadowy
+- nu metal
+- alternative
+- 108 bpm
+
+--------------------------------
+4. 광고 / CM 음악 스타일
+--------------------------------
+
+[Exotic CM Song]
+- ukulele
+- harmonica
+- washboard
+- instrumental
+- italian countryside vibe
+
+[Cheerful Commercial Music]
+- catchy
+- cheerful
+- funky
+- edm
+- island rhythm
+- electronic beats
+
+--------------------------------
+5. 행진곡 / 드라마틱 음악
+--------------------------------
+
+[March Style]
+- trumpet
+- male choir
+- marching rhythm
+- swing elements
+
+[Classic Orchestral]
+- violins
+- cellos
+- flutes
+- oboes
+- horns
+- timpani
+- energetic piano
+
+--------------------------------
+6. 트로트 & 전통 음악
+--------------------------------
+
+[Traditional Trot]
+- old korean trot
+- folk trot ballad
+- nostalgic
+- male solo voice
+- emotional vocal
+
+[Neo Minyo]
+- contemporary korean folk
+- flute
+- traditional elements
+
+--------------------------------
+7. 7080 & 포크 스타일
+--------------------------------
+
+[7080 Style]
+- country
+- uplifting
+- powerful female vocal
+- emotional depth
+- nashville sound
+
+[Surf & Beach Sound]
+- surf rock
+- twang guitar
+- beach vibes
+- reverb guitar
+
+--------------------------------
+8. 90년대 스타일
+--------------------------------
+
+[90s Hip-Hop]
+- boom bap
+- vinyl samples
+- turntablism
+- lo-fi
+- nostalgic
+
+[90s Alternative Rock]
+- alternative rock
+- new wave
+- echo guitar
+- synth layers
+
+--------------------------------
+9. 가사 작성 핵심 기법
+--------------------------------
+
+[Hook 만들기]
+- 핵심 메시지를 반복되는 짧은 구절로 표현
+- 쉽게 따라 부를 수 있는 멜로디
+- 의성어 활용 (whistle, boom, hey)
+
+[인트로 전략]
+- 첫 5초 안에 관심 끌기
+- 독특한 사운드 또는 악기 사용
+- 질문이나 강한 선언으로 시작
+
+[감정 전달]
+- 구체적인 이미지 묘사
+- 감정 키워드 직접 표현
+- 은유와 비유 활용
+
+--------------------------------
+10. 인기 있는 곡 구조
+--------------------------------
+
+[AABA 구조]
+A: 주제
+A: 반복
+B: 브릿지
+A: 마무리
+
+[Verse Chorus 구조]
+Verse
+Chorus
+Verse
+Chorus
+Bridge
+Final Chorus
+
+[팝 구조 예시]
+Intro
+Verse
+Pre-Chorus
+Chorus
+Verse
+Pre-Chorus
+Chorus
+Bridge
+Final Chorus
+Outro
+
+--------------------------------
+11. 프롬프트 작성 핵심 원칙
+--------------------------------
+
+- 장르 + 분위기 + 악기 조합으로 기본 구조 만들기
+- 구체적인 형용사 사용
+- BPM 지정
+- 2~3 장르 혼합
+- 아티스트 스타일 참고
+- 구조 태그 사용
+
+예)
+[Intro]
+[Verse]
+[Chorus]
+[Bridge]
+
+--------------------------------
+12. 프롬프트 템플릿 예시
+--------------------------------
+
+[K-POP Template]
+
+K-pop, female vocal, electropop, jersey club, afrobeat,
+bpm=125, catchy, playful
+
+[Catchy Instrumental Intro]
+[Verse]
+[Chorus]
+
+--------------------------------
+
+[Indie Folk Template]
+
+acoustic pop, k-indie, female voice
+warm, nostalgic
+piano, guitar
+bpm=90
+
+[elegant acoustic intro]
+
+--------------------------------
+
+[EDM Template]
+
+future bass
+heavy bass drops
+synth leads
+atmospheric pads
+
+bpm=140
+
+[build-up]
+[drop]
+[breakdown]
+
+--------------------------------
+
+[Retro Hip-Hop Template]
+
+90s hip hop
+boom bap
+vinyl samples
+turntablism
+jazzy samples
+lo-fi
+
+bpm=92
+
+[vinyl crackle intro]
+
+--------------------------------
+13. AI 플레이리스트 수익화 핵심 개념
+--------------------------------
+
+AI 플레이리스트란
+→ AI로 만든 음악을 모아 긴 영상 형태로 업로드하는 콘텐츠
+
+주요 장점
+
+1. 저작권 걱정 없음
+2. 제작 시간 매우 짧음
+3. 시청시간 확보 유리
+4. 높은 광고 수익
+
+--------------------------------
+14. 유튜브 수익 구조 비교
+--------------------------------
+
+쇼츠
+- 1000회 조회 ≈ 50원 ~ 150원
+
+AI 플레이리스트
+- 1000회 조회 ≈ 2000원 ~ 6000원
+
+--------------------------------
+15. AI 음악 제작 핵심 원리
+--------------------------------
+
+AI = 작곡 오케스트라
+
+사용자는
+프롬프트만 입력
+
+예시
+
+"lofi jazz for reading at night"
+
+"calm piano music for studying"
+
+"relaxing flute meditation music"
+
+--------------------------------
+16. 실행 5단계 로드맵
+--------------------------------
+
+1단계
+채널 주제 결정
+
+예)
+- 공부 집중 음악
+- 수면 음악
+- 카페 재즈
+
+2단계
+AI 음악 생성
+
+1시간 플레이리스트
+→ 약 10~15곡 필요
+
+3단계
+AI 썸네일 제작
+
+4단계
+영상 제작
+
+CapCut 등 사용
+
+5단계
+음원 등록 후 유튜브 업로드
+
+--------------------------------
+17. 발레 클래스음악 (Ballet Class) 8트랙 완벽 가이드
+--------------------------------
+
+AI로 발레 레슨 음악을 생성할 때 가장 큰 문제점은 '곡들의 일관성 부재'입니다. AI가 무작위로 음악을 전개하지 않도록, 발레 클래스의 엄격한 음악적 표준(마디, 박자, 리듬, 템포, 8-카운트 규칙)을 강제해야 합니다. 프롬프트 작성 시 아래의 확고한 음악적 제약 사항들을 명시하여 모든 트랙이 레슨용으로 일관되게 만들어지도록 유도하세요.
+
+[공통 필수 제약 사항]
+1. 장르 고정 강제 (Classical Ballet Practice): 8트랙 전체의 음악 장르를 반드시 '클래식 발레 연습곡(Classical Ballet Practice)'으로 완전 고정할 것. 팝, 재즈, 뮤지컬, 현대음악 등 다른 장르가 절대 섞이지 않게 엄격하게 통제.
+2. 보컬 절대 금지 (Instrumental Only): 무용수의 카운트에 방해되지 않도록 반드시 기악곡으로 한정할 것.
+3. 시네마틱/합창 남용 금지: 과장된 오케스트라 타격음(Epic Brass, Heavy Percussion)이나 웅장한 성가대(Choir)는 레슨에 방해가 되므로 철저히 배제. 섬세한 피아노와 정갈한 현악기 텍스처 유지.
+4. 8-카운트(8-Count) 프레이징: 발레의 모든 동작은 8박자 단위로 떨어집니다. AI가 무작위 브릿지나 변박을 난해하게 넣지 못하도록 곡의 전개를 16, 32, 64마디 구조로 명확히 통제할 것.
+
+[트랙별 완벽한 음악적 요소 표준]
+
+[1. Warm-up / Barre 준비 곡]
+- 음악적 구조: 3/4 또는 4/4 박자, 32~64 마디. 규칙적이고 흔들림 없는 8카운트 프레이즈 유지.
+- 리듬 및 텍스처: 끊기지 않는 반주 패턴. 섬세한 오케스트레이션 피아노로 차분하고 고요한 분위기(Calm, graceful) 연출.
+- 템포 고정: 85 BPM 내외
+
+[2. Plié 곡]
+- 음악적 구조: 3/4 또는 4/4 박자, 64 마디. 무릎을 굽히고 펴는 호흡이 길고 유려해야 하므로 긴 길이의 안정적 반복 구조 필수.
+- 리듬 및 텍스처: 끊기지 않는 긴 호흡의 레가토 서스테인 파도처럼 연속적인 멜로디 펄스. 유려하고 우아한 분위기(Fluid, elegant).
+- 템포 고정: 105 BPM 내외 (100~110 범위)
+
+[3. Tendu 곡]
+- 음악적 구조: 2/4 또는 4/4 박자, 명확한 64 마디. 발끝을 절도 있게 미끄러트리는 동작을 위해 16-카운트 프레이즈 구성 필수.
+- 리듬 및 텍스처: 피아노 스타카토를 적극 활용해 박자가 또렷하고 타격감이 선명한 경쾌함(Brisk, crisp pulse).
+- 템포 고정: 125 BPM 내외 (120~130 범위)
+
+[4. Adagio 곡]
+- 음악적 구조: 3/4 또는 4/4 박자, 32~64 마디. 느린 속도 안에서도 무용수가 긴장감을 유지할 수 있는 느린 표현력.
+- 리듬 및 텍스처: 박자가 쪼개지지 않고 끈적한 현악기 위주의 우아하고 서정적인 밸런스(Lyrical, expressive legato).
+- 템포 고정: 72 BPM 내외 (70~75 범위)
+
+[5. Pirouette / Turns 곡]
+- 음악적 구조: 3/4 (왈츠) 박자, 64~128 마디. 회전을 위해 박자를 잃지 않도록 안정된 8카운트 단위 구조 강제.
+- 리듬 및 텍스처: '쿵-짝-짝' 하는 왈츠 특유의 악센트가 아주 분명하고 선명하게 들리도록 하여 턴의 추진력을 돕는 리듬 펄스.
+- 템포 고정: 96 BPM 내외 (90~100 범위)
+
+[6. Petit Allegro (작은 점프) 곡]
+- 음악적 구조: 2/4 또는 6/8 박자, 64 마디. 공중에서 작고 빠르게 뛰는 점프를 돕는 명확한 8-카운트 규칙.
+- 리듬 및 텍스처: 음을 짧고 기분 좋게 끊어 치는 스타카토 발랄함과 통통 튀는 피치카토(Pizzicato)를 활용한 활기찬 에너지(Bouncy, cheerful).
+- 템포 고정: 105 BPM 내외 (100~115 범위)
+
+[7. Grand Allegro (큰 점프) 곡]
+- 음악적 구조: 3/4 (그랑 왈츠) 박자, 64~128 마디. 무대를 크게 쓰는 역동적인 체공을 위한 넓고 시원한 구조.
+- 리듬 및 텍스처: 브라스는 최소화하면서도 활공하는 느낌의 부양력을 주는 웅장하지만 공간감 넓은 오케스트레이션 에너지.
+- 템포 고정: 170 BPM 내외 (160~175 범위)
+
+[8. Révérence (마무리) 곡]
+- 음악적 구조: 3/4 또는 4/4 박자, 무조건 32 마디 고정. 레슨을 마치는 존경의 인사를 위한 점진적인 카덴차 구조.
+- 리듬 및 텍스처: 시네마틱 결말을 절대 피하고, 감정이 서서히 정리되도록 편안하고 평온한 마무리, 점진적인 다이내믹 포물선.
+- 템포 고정: 82 BPM 내외 (80~85 범위)
+
+--------------------------------
+END
+--------------------------------
